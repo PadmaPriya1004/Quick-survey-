@@ -29,28 +29,28 @@ A simple yet powerful Android app to create, take, and analyze surveys effortles
 ### 🏠 Home Screen
 
 <p align="center">
-  <img src="Screenshots/s.1.png" width="250"/>
+  <img src="ScreenShots/s.1.png" width="250"/>
 </p>
 
 ### 🛠️ Create Survey
 
 <p align="center">
-  <img src="Screenshots/s.2.png" width="250"/>
-  <img src="Screenshots/s.6.png" width="250"/>
+  <img src="ScreenShots/s.2.png" width="250"/>
+  <img src="ScreenShots/s.6.png" width="250"/>
 </p>
 
 ### 📋 Take Survey
 
 <p align="center">
-  <img src="Screenshots/s.7.png" width="250"/>
-  <img src="Screenshots/s.3.png" width="250"/>
+  <img src="ScreenShots/s.7.png" width="250"/>
+  <img src="ScreenShots/s.3.png" width="250"/>
 </p>
 
 
 ### 📊 Summary
 
 <p align="center">
-  <img src="Screenshots/s.4.png" width="250"/>
+  <img src="ScreenShots/s.4.png" width="250"/>
 </p>
 
 ---
@@ -67,7 +67,7 @@ A simple yet powerful Android app to create, take, and analyze surveys effortles
 1. Clone the repository
 
 ```bash
-git clone https://github.com/PadmaPriya1004/Quick-survey-.git
+git clone https://github.com/PadmaPriya1004/Quick-survey-
 ```
 
 2. Open the project in Android Studio
